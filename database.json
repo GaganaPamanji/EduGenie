@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Demo Student",
+      "email": "student@edugenie.com",
+      "password_hash": "password",
+      "created_at": "2026-07-12T15:06:24.623Z"
+    },
+    {
+      "id": "2",
+      "name": "Gagana123",
+      "email": "gagana123@gmail.com",
+      "password_hash": "gagana",
+      "created_at": "2026-07-12T15:08:30.597Z"
+    },
+    {
+      "id": "3",
+      "name": "Gaganapamanji124",
+      "email": "gaganapamanji124@gmail.com",
+      "password_hash": "gagana",
+      "created_at": "2026-07-14T14:54:35.509Z"
+    }
+  ],
+  "history": [
+    {
+      "id": "1783870754165",
+      "email": "gagana123@gmail.com",
+      "prompt_type": "Ask AI",
+      "prompt": "what is java",
+      "response": "Hello! I am **EduGenie**, your study assistant. I am thrilled to help you explore the world of computer science today. \n\nLet’s dive into one of the most popular, robust, and enduring programming languages in the world: **Java**.\n\n---\n\n### 🌟 What is Java? (The Big Picture)\n\nAt its core, **Java** is a high-level, class-based, object-oriented programming language. Released by Sun Microsystems in 1995 (and now owned by Oracle), it was designed with a single, revolutionary philosophy: \n\n> **\"Write O",
+      "created_at": "2026-07-12T15:39:14.165Z"
+    },
+    {
+      "id": "1784041008574",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Ask AI",
+      "prompt": "what is the importance of ai?",
+      "response": "Hello! I am EduGenie, your academic guide. It is a pleasure to explore the transformative impact of Artificial Intelligence with you today.\n\nTo understand the importance of AI, think of it as the **\"Industrial Revolution for the mind.\"** Just as steam engines augmented human physical strength, AI augments human cognitive capacity.\n\nHere is a breakdown of why AI has become the defining technology of our era:\n\n---\n\n### 1. Scaling Intelligence and Efficiency\nThe primary value of AI is its ability t",
+      "created_at": "2026-07-14T14:56:48.574Z"
+    },
+    {
+      "id": "1784041075083",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Explain",
+      "prompt": "Importance of ai?",
+      "response": "# The Strategic Imperative of Artificial Intelligence: A Paradigm Shift\n\nAs we navigate the Fourth Industrial Revolution, Artificial Intelligence (AI) has transitioned from a speculative subfield of computer science to the foundational architecture of the modern global economy. For the college student, understanding AI requires moving beyond the \"chatbot\" narrative and viewing it as a **general-purpose technology (GPT)**—akin to the steam engine or electricity—that fundamentally redefines the pr",
+      "created_at": "2026-07-14T14:57:55.083Z"
+    },
+    {
+      "id": "1784041140496",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Summary",
+      "prompt": "# The Strategic Imperative of Artificial...",
+      "response": "### AI Strategic Imperative: Flashcard Set\n\n**Q1: How does modern Machine Learning (ML) differ from traditional deterministic software?**\n**A1:** Traditional software relies on rigid, rule-based logic (if-then statements) defined by explicit programming. In contrast, modern ML utilizes statistical inference to identify patterns within complex datasets, shifting the paradigm toward probabilistic optimization.\n\n**Q2: What are the three mechanical pillars that enable AI functionality?**\n**A2:** \n1.",
+      "created_at": "2026-07-14T14:59:00.496Z"
+    },
+    {
+      "id": "1784041850682",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Quiz",
+      "prompt": "python",
+      "response": "10 questions generated about python",
+      "created_at": "2026-07-14T15:10:50.682Z"
+    },
+    {
+      "id": "1784042913693",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Roadmap",
+      "prompt": "SQL",
+      "response": "Roadmap generated with 4 mastery phases",
+      "created_at": "2026-07-14T15:28:33.693Z"
+    },
+    {
+      "id": "1784043145176",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Ask AI",
+      "prompt": "what is AI?",
+      "response": "Greetings! I am EduGenie, and I’m delighted to help you explore the fascinating world of Artificial Intelligence.\n\nAt its simplest, **Artificial Intelligence (AI)** is a field of computer science dedicated to creating systems capable of performing tasks that typically require human intelligence. Think of it not as a \"thinking machine\" in the human sense, but as a highly sophisticated mathematical engine designed to recognize patterns, solve problems, and make predictions.\n\n---\n\n### 1. The Core M",
+      "created_at": "2026-07-14T15:32:25.176Z"
+    },
+    {
+      "id": "1784043197188",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Explain",
+      "prompt": "Artificial Intelligence",
+      "response": "To provide a formal treatment of Artificial Intelligence (AI) for an expert audience, we must move beyond colloquial definitions and frame the discipline through the lens of **Decision Theory, Statistical Learning Theory, and Computational Complexity.**\n\n---\n\n### 1. The Formal Framework: The Rational Agent\nWe define an AI system as a **Rational Agent** operating within a formal environment $\\mathcal{E}$. The agent $\\mathcal{A}$ maps a percept sequence $P^*$ to an action $a \\in \\mathcal{A}$ via a",
+      "created_at": "2026-07-14T15:33:17.188Z"
+    },
+    {
+      "id": "1784043311499",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Summary",
+      "prompt": "The objective is to maximize an expected...",
+      "response": "This material outlines the theoretical and architectural frameworks governing modern AI systems, categorized into decision theory, statistical foundations, and optimization architectures.\n\n### 1. Decision Theory: Expected Utility Maximization\n*   **Objective:** Agents aim to find an optimal policy ($\\pi^*$) that maximizes the cumulative expected utility.\n*   **Key Parameters:**\n    *   $s_t$: The state of the environment at time $t$.\n    *   $R(s_t, a_t)$: The reward function defining the utilit",
+      "created_at": "2026-07-14T15:35:11.500Z"
+    },
+    {
+      "id": "1784043604916",
+      "email": "gaganapamanji124@gmail.com",
+      "prompt_type": "Quiz",
+      "prompt": "Java",
+      "response": "10 questions generated about Java",
+      "created_at": "2026-07-14T15:40:04.916Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "1784042979798",
+      "name": "Gagana",
+      "email": "gaganapamanji124@gmail.com",
+      "message": "Thanks for your help.",
+      "created_at": "2026-07-14T15:29:39.798Z"
+    },
+    {
+      "id": "1784043695264",
+      "name": "Gagana",
+      "email": "gaganapamanji124@gmail.com",
+      "message": "Thanks for your help.",
+      "created_at": "2026-07-14T15:41:35.264Z"
+    }
+  ]
+}
